@@ -1,0 +1,207 @@
+/* ========= HEADER ========= */
+
+.top-bar {
+  background-color: #F4B400;
+  color: white;
+  padding: 8px 20px;
+  width: 100%;
+  font-size: 15px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.header-top-left-item a {
+  color: white;
+  text-decoration: none;
+  margin: 0 5px;
+  font-weight: 500;
+}
+
+.header-top-left-item a:hover {
+  color: #ffffff;
+}
+
+.header-top-left-item i {
+  color: white;
+  margin-right: 6px;
+}
+
+.separator {
+  color: white;
+  margin: 0 5px;
+}
+
+.site-header {
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: rgba(0, 0, 0, 0.45) 0px 25px 20px -20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.header-container {
+  background: #2E7D32;
+  width: 100%;
+  height: 90px;
+  max-width: 1300px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+/* ===== LOGO ===== */
+.logo img {
+  height: 130px !important;
+  width: 140px;
+  position: absolute;
+  border-radius: 50%;
+  top: 20%;
+  left: 2%;
+}
+
+/* ===== NAVIGATION ===== */
+.site-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.site-nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 900;
+  font-size: 20px;
+  transition: 0.3s ease;
+}
+
+.site-nav ul li a:hover {
+  color: #ffffff;
+  border-bottom: 3px solid #ffff;
+}
+
+/* ===== CTA BUTTON ===== */
+.btn.btn-primary {
+  font-size: 17px;
+  margin-right: 30px;
+  padding: 16px 45px;
+  background: #F4B400;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.btn.btn-primary:hover {
+  background: #e0a503;
+}
+
+/* ===== HAMBURGER ===== */
+.hamburger {
+  display: none;
+  font-size: 24px;
+  color: #fff;
+  cursor: pointer;
+}
+.site-nav .close-menu {
+  display: none;
+}
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  /* Show hamburger */
+  .hamburger {
+    display: block;
+    font-size: 26px;
+    color: #fff;
+    cursor: pointer;
+  }
+
+  /* Hide header CTA */
+  .header-cta {
+    display: none;
+  }
+
+  /* Mobile nav container */
+  .site-nav {
+    position: absolute;
+    top: 100%; /* below the header */
+    left: 0;
+    width: 100%;
+    background: #2E7D32;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    z-index: 999;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+  }
+
+  .site-nav.active {
+    display: flex;
+  }
+
+  /* Mobile nav links */
+  .site-nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+  }
+
+  .site-nav ul li a {
+    font-size: 18px; /* adjust for 1024px */
+    color: #fff;
+    font-weight: 700;
+    display: block;
+    padding: 10px 0;
+    text-align: center;
+  }
+
+  .site-nav ul li a:hover {
+    color: #F4B400;
+  }
+
+  /* Close button */
+  .site-nav .close-menu {
+    display: block;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 28px;
+    color: #fff;
+    cursor: pointer;
+  }
+}
+
+/* For smaller tablets and phones */
+@media (max-width: 768px) {
+  .site-nav ul li a {
+    font-size: 16px; /* smaller font */
+  }
+}
+
+@media (max-width: 480px) {
+  .site-nav ul li a {
+    font-size: 14px; /* even smaller font */
+  }
+
+  .logo img {
+    height: 95px !important;
+    width: 100px;
+  }
+
+  .btn.btn-primary {
+    font-size: 15px;
+    padding: 12px 25px;
+  }
+
+  .top-bar {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+}

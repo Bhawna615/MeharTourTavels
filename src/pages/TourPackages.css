@@ -1,0 +1,130 @@
+/* Packages Section */
+.bd-blog-area {
+ padding: 50px 10px;
+  background-color: #f5f7fa;
+}
+.tour-card{
+margin-bottom: 30px;
+}
+.bd-blog-wrapper {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bd-blog-wrapper:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* Image */
+.blog-thumb img {
+  width: 350px;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Content */
+.blog-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.blog-meta-list {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #1a8b00;
+  margin-bottom: 10px;
+}
+
+.blog-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.blog-meta-item .meta-icon {
+  color: #1a8b00;
+}
+
+.blog-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.blog-title a {
+  text-decoration: none;
+   color: #fdd90b;
+  
+}
+
+.blog-title a:hover {
+ color: #e7df0a;
+}
+
+/* View Details Button */
+.blog-btn .bd-primary-btn {
+  display: inline-block;
+  width: 100%;
+  padding: 12px 0;
+  background: #1d8d04;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.blog-btn .bd-primary-btn:hover {
+  background: #3cc40f;
+  color: #fff;
+}
+
+/* Flex row to keep 3 cards in single row */
+.row.no-wrap {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 30px;
+}
+
+/* Responsive */
+/* Default (Desktop ≥1024px) → 3 cards */
+.tour-card {
+  flex: 0 0 calc(33.33% - 20px);
+}
+
+/* Tablet (≤1024px) → 2 cards */
+@media (max-width: 1024px) {
+   .row.no-wrap {
+  flex-wrap: wrap;
+}
+  .tour-card {
+    flex: 0 0 calc(50% - 20px);
+  }
+}
+
+/* Mobile (≤768px) → 2 cards */
+@media (max-width: 768px) {
+   .row.no-wrap {
+  flex-wrap: wrap;
+}
+  .tour-card {
+    flex: 0 0 calc(50% - 15px);
+  }
+}
+
+/* Small Mobile (≤480px) → 1 card */
+@media (max-width: 480px) {
+  .row.no-wrap {
+  flex-wrap: wrap;
+}
+  .tour-card {
+    flex: 0 0 100%;
+  }
+}

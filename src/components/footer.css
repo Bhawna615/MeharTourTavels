@@ -1,0 +1,94 @@
+/* ============================
+   Footer Theme Colors
+===============================*/
+:root {
+  --primary: #1E5631;      /* Mountain Navy */
+  --secondary: #030506;    /* Forest Green */
+  --accent-2: #F4B400;       /* Sunset Orange */
+  --accent: #f5b60a;       
+  --light: #F7F7F7;
+  --white: #FFFFFF;
+}
+
+/* ============================
+   Footer Styling
+===============================*/
+.footer {
+  
+  box-shadow: rgba(0, 0, 0, 1.30) 0px -20px 20px -20px;
+
+
+  background: var(--primary);
+  color: var(--white);
+  padding-top: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-top {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 40px;
+  padding: 20px;
+}
+
+/* Titles */
+.footer-top h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: var(--accent);
+}
+
+/* About text */
+.footer-about p {
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+/* Quick Links */
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: var(--white);
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: var(--accent);
+}
+
+/* Contact */
+.footer-contact p {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+/* Social Icons */
+.footer-social .social-icons a {
+  margin-right: 12px;
+  font-size: 20px;
+  color: var(--white);
+  transition: 0.3s;
+}
+
+.footer-social .social-icons a:hover {
+  color: var(--accent);
+}
+
+/* Bottom strip */
+.footer-bottom {
+  text-align: center;
+  background: var(--accent-2);
+  padding: 12px;
+  margin-top: 20px;
+  font-size: 13px;
+}

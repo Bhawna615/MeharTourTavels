@@ -1,0 +1,119 @@
+.reviews-section {
+  background-color: #f5f7fa;
+}
+
+.reviews-title {
+  text-align: center;
+  color: #4CAF50;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.review-form-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 600px;   /* controls card width */
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  justify-content: center;
+  margin: 0 auto;     /* centers horizontally */
+}
+
+.review-form-card input,
+.review-form-card textarea {
+  width: 96%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.star-rating {
+  font-size: 28px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.star {
+  color: #ccc; /* Blank star */
+  transition: color 0.2s;
+}
+
+.star.filled {
+  color: #FFD700; /* Gold star when clicked */
+}
+
+.custom-file-upload {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 16px;
+  margin: 15px;
+}
+
+.custom-file-upload input {
+  display: none;
+}
+
+.review-form-card button {
+  background: #4CAF50;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 15px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.review-form-card button:hover {
+  background: #45a049;
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.review-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.review-rating {
+  color: #FFD700;
+  font-weight: bold;
+}
+
+.review-image {
+  max-width: 100%;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+.review-date {
+  font-size: 12px;
+  color: #777;
+}
+
+/* ⭐ NEW: Star Hover Effect */
+/* .star:hover,
+.star:hover ~ .star {
+  color: #FFD700;
+} */
