@@ -14,14 +14,14 @@ function Header() {
       <div className="top-bar">
         <div className="header-top-left-item">
           <span><i className="fa-solid fa-phone"></i></span>
-          <a href="tel:+919418094125">+91 9418094125</a>
+          <a to="tel:+919418094125">+91 9418094125</a>
           <span className="separator">|</span>
-          <a href="tel:+917018172074">+91 7018172074</a>
+          <a to="tel:+917018172074">+91 7018172074</a>
           <span className="separator">|</span>
-          <a href="tel:+918580593956">+91 8580593956</a>
+          <a to="tel:+918580593956">+91 8580593956</a>
           <span className="separator">|</span>
           <span><i className="fa-solid fa-envelope"></i></span>
-          <a href="mailto:mehartours@gmail.com">mehartours@gmail.com</a>
+          <a to="mailto:mehartours@gmail.com">mehartours@gmail.com</a>
         </div>
       </div>
 

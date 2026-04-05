@@ -34,12 +34,12 @@ function Footer() {
         <div className="footer-social">
           <h3>Follow Us</h3>
           <div className="social-icons"style={{marginBottom:"10px"}}>
-            <a href="#"><i className="fab fa-facebook-f"></i></a>
-            <a href="#"><i className="fab fa-instagram"></i></a>
-            <a href="#"><i className="fab fa-twitter"></i></a>
+            <a to="#"><i className="fab fa-facebook-f"></i></a>
+            <a to="#"><i className="fab fa-instagram"></i></a>
+            <a to="#"><i className="fab fa-twitter"></i></a>
           </div>
           <div>
-            <a href="/admin-login" className="admin-link"style={{textDecoration:"none",color:"#fff"}}>Admin Login</a>
+            <a to="/admin-login" className="admin-link"style={{textDecoration:"none",color:"#fff"}}>Admin Login</a>
           </div>
         </div>
       </div>

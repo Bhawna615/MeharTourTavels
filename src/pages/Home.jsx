@@ -82,7 +82,7 @@ export default function Home() {
       From snowy valleys to peaceful lakes — discover handpicked destinations
       with unforgettable experiences.
     </p>
-    <a href="/tours-packages" className="hero-btn">
+    <a to="/tours-packages" className="hero-btn">
       Explore Packages
     </a>
   </div>
@@ -365,7 +365,7 @@ export default function Home() {
 
       {/* WHATSAPP FLOATING BUTTON */}
       <a
-        href="https://wa.me/919418094125 "
+        to="https://wa.me/919418094125 "
         target="_blank"
         className="whatsapp-float"
       >

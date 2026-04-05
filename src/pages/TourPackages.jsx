@@ -19,7 +19,7 @@ export default function TourPackages() {
           <div className="col-4 mb-4">
             <article className="bd-blog-wrapper blog-default blog-style-three">
               <div className="blog-thumb image-hover-effect">
-                <a href="/shimla-chandigarh-tour">
+                <a to="/shimla-chandigarh-tour">
                   <img src={manaliImg} alt="Shimla Chandigarh Tour" />
                 </a>
               </div>
@@ -38,12 +38,12 @@ export default function TourPackages() {
                 </div>
 
                 <h5 className="blog-title mb-30 underline">
-                  <a href="/shimla-chandigarh-tour">Shimla Chandigarh Tour</a>
+                  <a to="/shimla-chandigarh-tour">Shimla Chandigarh Tour</a>
                 </h5>
 
                 <div className="blog-btn">
                   <a
-                    href="/shimla-chandigarh-tour"
+                    to="/shimla-chandigarh-tour"
                     className="bd-primary-btn btn-style has-arrow radius-60"
                   >
                     <span className="bd-primary-btn-text">View Details</span>
@@ -61,7 +61,7 @@ export default function TourPackages() {
           <div className="col-lg-4 col-12 mb-4">
             <article className="bd-blog-wrapper blog-default blog-style-three">
               <div className="blog-thumb image-hover-effect">
-                <a href="/spiti-tour">
+                <a to="/spiti-tour">
                   <img src={spitiImg} alt="Spiti Tour" />
                 </a>
               </div>
@@ -84,12 +84,12 @@ export default function TourPackages() {
                 </div>
 
                 <h5 className="blog-title mb-30 underline">
-                  <a href="/spiti-tour">Spiti Tour</a>
+                  <a to="/spiti-tour">Spiti Tour</a>
                 </h5>
 
                 <div className="blog-btn">
                   <a
-                    href="/spiti-tour"
+                    to="/spiti-tour"
                     className="bd-primary-btn btn-style has-arrow radius-60"
                   >
                     <span className="bd-primary-btn-text">View Details</span>
@@ -107,7 +107,7 @@ export default function TourPackages() {
           <div className="col-lg-4 col-12 mb-4">
             <article className="bd-blog-wrapper blog-default blog-style-three">
               <div className="blog-thumb image-hover-effect">
-                <a href="/manali-tour">
+                <a to="/manali-tour">
                   <img src={shimlaImg} alt="Shimla Manali Tour" />
                 </a>
               </div>
@@ -130,12 +130,12 @@ export default function TourPackages() {
                 </div>
 
                 <h5 className="blog-title mb-30 underline">
-                  <a href="/manali-tour">Shimla Manali Tour</a>
+                  <a to="/manali-tour">Shimla Manali Tour</a>
                 </h5>
 
                 <div className="blog-btn">
                   <a
-                    href="/manali-tour"
+                    to="/manali-tour"
                     className="bd-primary-btn btn-style has-arrow radius-60"
                   >
                     <span className="bd-primary-btn-text">View Details</span>
@@ -157,7 +157,7 @@ export default function TourPackages() {
           <div className="col-lg-4 mb-4">
             <article className="bd-blog-wrapper blog-default blog-style-three">
               <div className="blog-thumb image-hover-effect">
-                <a href="/shimla-chandigarh-tour">
+                <a to="/shimla-chandigarh-tour">
                   <img src={dharamshalaImg1} alt="Shimla Chandigarh Tour" />
                 </a>
               </div>
@@ -176,12 +176,12 @@ export default function TourPackages() {
                 </div>
 
                 <h5 className="blog-title mb-30 underline">
-                  <a href="/Himachal-tour">Shimla/Manali/Dharamshala</a>
+                  <a to="/Himachal-tour">Shimla/Manali/Dharamshala</a>
                 </h5>
 
                 <div className="blog-btn">
                   <a
-                    href="/Himachal-tour"
+                    to="/Himachal-tour"
                     className="bd-primary-btn btn-style has-arrow radius-60"
                   >
                     <span className="bd-primary-btn-text">View Details</span>
@@ -199,7 +199,7 @@ export default function TourPackages() {
           <div className="col-lg-4 col-12 mb-4">
             <article className="bd-blog-wrapper blog-default blog-style-three">
               <div className="blog-thumb image-hover-effect">
-                <a href="/spiti-tour">
+                <a to="/spiti-tour">
                   <img src={spitiImg} alt="Spiti Tour" />
                 </a>
               </div>
@@ -222,12 +222,12 @@ export default function TourPackages() {
                 </div>
 
                 <h5 className="blog-title mb-30 underline">
-                  <a href="/spiti-tour">Spiti Tour</a>
+                  <a to="/spiti-tour">Spiti Tour</a>
                 </h5>
 
                 <div className="blog-btn">
                   <a
-                    href="/spiti-tour"
+                    to="/spiti-tour"
                     className="bd-primary-btn btn-style has-arrow radius-60"
                   >
                     <span className="bd-primary-btn-text">View Details</span>
@@ -245,7 +245,7 @@ export default function TourPackages() {
           <div className="col-lg-4 col-12 mb-4">
             <article className="bd-blog-wrapper blog-default blog-style-three">
               <div className="blog-thumb image-hover-effect">
-                <a href="/manali-tour">
+                <a to="/manali-tour">
                   <img src={shimlaImg} alt="Shimla Manali Tour" />
                 </a>
               </div>
@@ -268,12 +268,12 @@ export default function TourPackages() {
                 </div>
 
                 <h5 className="blog-title mb-30 underline">
-                  <a href="/manali-tour">Shimla Manali Tour</a>
+                  <a to="/manali-tour">Shimla Manali Tour</a>
                 </h5>
 
                 <div className="blog-btn">
                   <a
-                    href="/manali-tour"
+                    to="/manali-tour"
                     className="bd-primary-btn btn-style has-arrow radius-60"
                   >
                     <span className="bd-primary-btn-text">View Details</span>
@@ -294,7 +294,7 @@ export default function TourPackages() {
           <div className="col-4 mb-4">
             <article className="bd-blog-wrapper blog-default blog-style-three">
               <div className="blog-thumb image-hover-effect">
-                <a href="/shimla-chandigarh-tour">
+                <a to="/shimla-chandigarh-tour">
                    <img src={dharamshalaImg} alt="Pangi Valley Tour" />
                 </a>
               </div>
@@ -313,12 +313,12 @@ export default function TourPackages() {
                 </div>
 
                 <h5 className="blog-title mb-30 underline">
-                  <a href="/pangi-valley-tour">Pangi Valley Tour</a>
+                  <a to="/pangi-valley-tour">Pangi Valley Tour</a>
                 </h5>
 
                 <div className="blog-btn">
                   <a
-                    href="/pangi-valley-tour"
+                    to="/pangi-valley-tour"
                     className="bd-primary-btn btn-style has-arrow radius-60"
                   >
                     <span className="bd-primary-btn-text">View Details</span>
