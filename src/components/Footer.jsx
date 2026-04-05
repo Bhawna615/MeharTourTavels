@@ -17,10 +17,10 @@ function Footer() {
         <div className="footer-links">
           <h3>Quick Links</h3>
           <ul>
-            <li><Link to="/">Home</Link></li>
-            <li><Link to="/about">About Us</Link></li>
-            <li><Link to="/tours">Tours & Packages</Link></li>
-            <li><Link to="/contact">Contact</Link></li>
+            <li><Link href="/">Home</Link></li>
+            <li><Link href="/about">About Us</Link></li>
+            <li><Link href="/tours">Tours & Packages</Link></li>
+            <li><Link href="/contact">Contact</Link></li>
           </ul>
         </div>
 
@@ -34,12 +34,12 @@ function Footer() {
         <div className="footer-social">
           <h3>Follow Us</h3>
           <div className="social-icons"style={{marginBottom:"10px"}}>
-            <a to="#"><i className="fab fa-facebook-f"></i></a>
-            <a to="#"><i className="fab fa-instagram"></i></a>
-            <a to="#"><i className="fab fa-twitter"></i></a>
+            <a href="#"><i className="fab fa-facebook-f"></i></a>
+            <a href="#"><i className="fab fa-instagram"></i></a>
+            <a href="#"><i className="fab fa-twitter"></i></a>
           </div>
           <div>
-            <a to="/admin-login" className="admin-link"style={{textDecoration:"none",color:"#fff"}}>Admin Login</a>
+            <a href="/admin-login" className="admin-link"style={{textDecoration:"none",color:"#fff"}}>Admin Login</a>
           </div>
         </div>
       </div>

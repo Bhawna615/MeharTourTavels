@@ -14,14 +14,14 @@ function Header() {
       <div className="top-bar">
         <div className="header-top-left-item">
           <span><i className="fa-solid fa-phone"></i></span>
-          <a to="tel:+919418094125">+91 9418094125</a>
+          <a href="tel:+919418094125">+91 9418094125</a>
           <span className="separator">|</span>
-          <a to="tel:+917018172074">+91 7018172074</a>
+          <a href="tel:+917018172074">+91 7018172074</a>
           <span className="separator">|</span>
-          <a to="tel:+918580593956">+91 8580593956</a>
+          <a href="tel:+918580593956">+91 8580593956</a>
           <span className="separator">|</span>
           <span><i className="fa-solid fa-envelope"></i></span>
-          <a to="mailto:mehartours@gmail.com">mehartours@gmail.com</a>
+          <a href="mailto:mehartours@gmail.com">mehartours@gmail.com</a>
         </div>
       </div>
 
@@ -30,7 +30,7 @@ function Header() {
 
         {/* LOGO */}
         <div className="logo">
-          <Link to="/">
+          <Link href="/">
             <img src={logo} alt="Mehar Tour And Travels" />
           </Link>
         </div>
@@ -51,17 +51,17 @@ function Header() {
           </div>
 
           <ul>
-            <li><Link to="/" onClick={() => setMenuOpen(false)}>Home</Link></li>
-            <li><Link to="/about" onClick={() => setMenuOpen(false)}>About Us</Link></li>
-            <li><Link to="/tours-packages" onClick={() => setMenuOpen(false)}>Tours & Packages</Link></li>
-            <li><Link to="/contact" onClick={() => setMenuOpen(false)}>Contact</Link></li>
-            <li><Link to="/reviews" onClick={() => setMenuOpen(false)}>Reviews</Link></li>
+            <li><Link href="/" onClick={() => setMenuOpen(false)}>Home</Link></li>
+            <li><Link href="/about" onClick={() => setMenuOpen(false)}>About Us</Link></li>
+            <li><Link href="/tours-packages" onClick={() => setMenuOpen(false)}>Tours & Packages</Link></li>
+            <li><Link href="/contact" onClick={() => setMenuOpen(false)}>Contact</Link></li>
+            <li><Link href="/reviews" onClick={() => setMenuOpen(false)}>Reviews</Link></li>
           </ul>
         </nav>
 
         {/* CTA (Desktop only) */}
         <div className="header-cta">
-          <Link to="/contact" className="btn btn-primary">Enquire Now</Link>
+          <Link href="/contact" className="btn btn-primary">Enquire Now</Link>
         </div>
 
       </div>

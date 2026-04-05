@@ -82,7 +82,7 @@ export default function Home() {
       From snowy valleys to peaceful lakes — discover handpicked destinations
       with unforgettable experiences.
     </p>
-    <a to="/tours-packages" className="hero-btn">
+    <a href="/tours-packages" className="hero-btn">
       Explore Packages
     </a>
   </div>
